@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Everbound — JT Games Studios</title>
 <meta name="description" content="Everbound: explore arquipélagos flutuantes, cultive sua ilha e desbrave o desconhecido ao lado de Rook, a raposa exploradora. Em breve para Android e PC.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Everbound — JT Games Studios">
+<meta property="og:description" content="Explore arquipélagos flutuantes, cultive sua ilha e desbrave o desconhecido ao lado de Rook, a raposa exploradora.">
+<meta property="og:image" content="https://everbound-kappa.vercel.app/images/banner.jpg">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -18,11 +22,12 @@
     </a>
     <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
     <ul class="nav-links" id="navLinks">
-       <li><a href="#updates">Updates</a></li>
+      <li><a href="#updates">Updates</a></li>
       <li><a href="#mundo">O mundo</a></li>
       <li><a href="#jogo">O jogo</a></li>
       <li><a href="#lancamento">Lançamento</a></li>
       <li><a href="#capturas">Capturas</a></li>
+      <li><a href="https://jt-games-studios.itch.io/" target="_blank" rel="noopener">Versão de teste</a></li>
       <li><a href="#newsletter" class="btn btn-primary nav-cta" style="box-shadow:none;padding:.6em 1.3em;">Cadastre-se</a></li>
     </ul>
   </div>
@@ -34,7 +39,8 @@
     <div class="container">
       <p class="hero-tag">Um novo mundo flutuante te espera.</p>
       <div class="hero-actions">
-        <a href="#newsletter" class="btn btn-primary">Quero ser avisado</a>
+        <a href="https://jt-games-studios.itch.io/" class="btn btn-primary" target="_blank" rel="noopener">Jogar a versão de teste</a>
+        <a href="#newsletter" class="btn btn-ghost">Quero ser avisado</a>
         <a href="#jogo" class="btn btn-ghost">Ver o jogo</a>
       </div>
     </div>
@@ -42,6 +48,35 @@
 </header>
 
 <main>
+
+  <section id="updates" class="section-alt">
+    <div class="container">
+      <div class="section-head center">
+        <p class="eyebrow">NOVIDADES</p>
+        <h2>O que chegou nas versões de teste</h2>
+        <p>As atualizações saem primeiro no itch.io, antes das lojas. Aqui está um resumo da mais recente.</p>
+      </div>
+
+      <article class="update-card">
+        <div class="update-head">
+          <span class="update-ver">0.9.1</span>
+          <div>
+            <h3>Oceano Aberto</h3>
+            <span class="update-date">15 de novembro de 2026</span>
+          </div>
+        </div>
+        <ul class="update-list">
+          <li><strong>Cais e Marujo Bento:</strong> o cais da Sua Ilha ganhou vida, com o Marujo Bento dublado e falas que mudam com a hora e o tempo.</li>
+          <li><strong>Seis espadas:</strong> de Madeira a Obsidiana. O personagem troca sozinho entre picareta e espada, conforme o alvo.</li>
+          <li><strong>34 conquistas novas:</strong> combate, exploração, construção, campo, ofício e economia.</li>
+          <li><strong>Jangada e navegação:</strong> a jangada modular e o mar já existem nos bastidores. O oceano ainda está fechado e chega nas próximas atualizações.</li>
+        </ul>
+        <div class="update-actions">
+          <a href="https://jt-games-studios.itch.io/" class="btn btn-primary" target="_blank" rel="noopener">Baixar no itch.io</a>
+        </div>
+      </article>
+    </div>
+  </section>
 
   <section id="mundo">
     <div class="container story">
@@ -137,11 +172,12 @@
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.43 11.43 0 0 0-8.94 0L5.65 5.67c-.18-.28-.54-.37-.83-.22-.3.16-.42.54-.26.85L6.4 9.48C3.3 11.25 1.28 14.44 1 18h22c-.28-3.56-2.3-6.75-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
           Android
         </div>
-        <div class="platform-chip">
+        <a class="platform-chip" href="https://jt-games-studios.itch.io/" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16v11H4V4zm-1 13h18v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-1z"/></svg>
           PC via itch.io
-        </div>
+        </a>
       </div>
+      <p class="platforms-note">Quer jogar antes das lojas? As versões de teste ficam no <a href="https://jt-games-studios.itch.io/" target="_blank" rel="noopener">itch.io da JT Games Studios</a>.</p>
     </div>
   </section>
 
@@ -155,6 +191,8 @@
         <img src="images/screenshot1.png" alt="Captura de tela 1 de Everbound" style="border-radius:16px; border:5px solid var(--navy);">
         <img src="images/screenshot2.png" alt="Captura de tela 2 de Everbound" style="border-radius:16px; border:5px solid var(--navy);">
         <img src="images/screenshot3.png" alt="Captura de tela 3 de Everbound" style="border-radius:16px; border:5px solid var(--navy);">
+        <img src="images/screenshot4.jpg" alt="Rook em seu acampamento, com a fornalha, a cama e a bancada de trabalho, e os controles de toque na tela" style="border-radius:16px; border:5px solid var(--navy);">
+        <img src="images/screenshot5.jpg" alt="Rook pescando na beira da ilha" style="border-radius:16px; border:5px solid var(--navy); image-rendering:pixelated;">
       </div>
     </div>
   </section>
@@ -181,7 +219,7 @@
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Acesso antecipado e lançamento</li>
         </ul>
 
-        <p class="signup-note">Sem spam. Seu e-mail é usado apenas para novidades sobre Everbound e pode ser removido a qualquer momento.</p>
+        <p class="signup-note">Sem spam. Seu e-mail é usado apenas para novidades sobre Everbound e pode ser removido a qualquer momento. Veja a <a href="politica-de-privacidade.html" style="text-decoration:underline;">Política de Privacidade</a>.</p>
       </div>
     </div>
   </section>
@@ -200,6 +238,9 @@
         <a href="#jogo">O jogo</a>
         <a href="#lancamento">Lançamento</a>
         <a href="#newsletter">Cadastre-se</a>
+        <a href="https://jt-games-studios.itch.io/" target="_blank" rel="noopener">Versão de teste</a>
+        <a href="politica-de-privacidade.html">Política de Privacidade</a>
+        <a href="mailto:contatojtgamesstudios@gmail.com">Contato</a>
       </div>
     </div>
     <div class="footer-bottom">
